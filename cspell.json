@@ -35,6 +35,7 @@
     "tsbuildinfo",
     "tsdoc",
     "tsgolint",
+    "tsrs",
     "typedoc",
     "vite",
     "vitest",
