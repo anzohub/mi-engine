@@ -12,21 +12,20 @@ concurrency:
 jobs:
   build-and-release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v5
-
-      - name: Install pnpm
-        uses: pnpm/action-setup@v4.4.0
+        uses: actions/checkout@v7.0.1
         with:
-          version: 12.28.0
+          persist-credentials: false
 
-      - name: Install Node.js
-        uses: actions/setup-node@v5
+      - name: Setup pnpm and Node.js
+        uses: pnpm/setup@v3.2.0
         with:
-          node-version: 26.9.0
-          cache: "pnpm"
+          cache: true
+          install: false
 
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
