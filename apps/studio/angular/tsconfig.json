@@ -6,6 +6,7 @@
     "module": "preserve",
     "moduleResolution": "bundler",
     "lib": ["ES2022", "DOM"],
+    "allowImportingTsExtensions": false,
     "experimentalDecorators": true,
     "importHelpers": true,
     "isolatedModules": true,
