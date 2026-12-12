@@ -41,6 +41,7 @@ overrides:
 nodeVersion: "26.9.0"
 engineStrict: true
 minimumReleaseAge: 2880
+trustPolicy: no-downgrade
 
 allowBuilds:
   "@parcel/watcher": true
