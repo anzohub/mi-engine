@@ -2,7 +2,7 @@ import { defineConfig } from "vite-plus";
 
 export default defineConfig({
   staged: {
-    "*": ["vp check --fix", "pnpm lint:spell"],
+    "*": ["vp check --fix --deny-warnings", "pnpm lint:spell"],
     "*.md": "markdownlint --ignore-path .gitignore",
     "*.css": "stylelint --ignore-path .gitignore",
   },

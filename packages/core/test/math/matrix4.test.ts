@@ -87,77 +87,43 @@ describe("copy()", () => {
     expect(source.elements).toEqual(target.elements);
   });
 
-  it("does not modify the source matrix", () => {
-    // TODO
-  });
+  it.todo("does not modify the source matrix");
 
-  it("preserves the existing elements array", () => {
-    // TODO
-  });
+  it.todo("preserves the existing elements array");
 
-  it("returns the current matrix instance", () => {
-    // TODO
-  });
+  it.todo("returns the current matrix instance");
 });
 
 describe("clone()", () => {
-  it("creates an independent copy with the same elements", () => {
-    // TODO
-  });
+  it.todo("creates an independent copy with the same elements");
 
-  it("does not modify the original when the clone is changed", () => {
-    // TODO
-  });
+  it.todo("does not modify the original when the clone is changed");
 });
 
 describe("multiply()", () => {
-  it("leaves the matrix unchanged when multiplied by the identity matrix", () => {
-    // TODO
-  });
+  it.todo("leaves the matrix unchanged when multiplied by the identity matrix");
 
-  it("produces the other matrix when the identity matrix is multiplied by it", () => {
-    // TODO
-  });
+  it.todo("produces the other matrix when the identity matrix is multiplied by it");
 
-  it("multiplies two matrices using the correct multiplication order", () => {
-    // TODO
-  });
+  it.todo("multiplies two matrices using the correct multiplication order");
 
-  it("handles multiplication with the same matrix instance", () => {
-    // TODO
-  });
+  it.todo("handles multiplication with the same matrix instance");
 
-  it("modifies the current matrix in place", () => {
-    // TODO
-  });
+  it.todo("modifies the current matrix in place");
 
-  it("returns the current matrix instance", () => {
-    // TODO
-  });
+  it.todo("returns the current matrix instance");
 });
 
 describe("setTranslation()", () => {
-  it("sets the translation components to the provided values", () => {
-    // TODO
-  });
+  it.todo("sets the translation components to the provided values");
 
-  it("replaces the existing translation components", () => {
-    // TODO
-  });
+  it.todo("replaces the existing translation components");
 
-  it("preserves the other matrix elements", () => {
-    // TODO
-  });
+  it.todo("preserves the other matrix elements");
 
-  it("preserves the homogeneous component", () => {
-    // TODO
-  });
+  it.todo("preserves the homogeneous component");
 
-  it("accepts negative translation values", () => {
-    // TODO
-  });
+  it.todo("accepts negative translation values");
 
-  it("returns the current matrix instance", () => {
-    // TODO
-  });
+  it.todo("returns the current matrix instance");
 });
