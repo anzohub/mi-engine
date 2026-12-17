@@ -31,6 +31,54 @@ Currently, no infrastructure should be assumed to exist:
 - No capability registry
 - No dynamic extension loader
 
+## Runtime State and Spatial Scene Direction
+
+The agreed direction is for ECS and Systems to form the Runtime's internal
+foundation. The Runtime owns canonical live engine state, with World and ECS
+providing the entity/component model and systems processing that state.
+
+A future scene-oriented API should make common spatial workflows accessible
+without requiring consumers to know or manipulate ECS directly.
+
+As a possible evolution, mi-engine may investigate an optional, declarative
+React integration inspired by React Three Fiber that lets developers represent
+and control scenes through React components over the engine's public APIs,
+without making React a Runtime dependency or requiring the integration to
+reproduce React Three Fiber's design.
+
+A hierarchical Scene Graph is a spatial view and authoring model over that same
+Runtime state, not a second mutable model. Persistent spatial nodes need
+canonical identity and state in the Runtime. Lightweight handles or facades
+over ECS entities are one possible public representation; the exact API and
+mapping remain open for validation. Transform is not required for every
+entity, and parent-child hierarchy does not replace non-spatial entities or
+other kinds of relationships. Resources, geometries, materials, helpers, and
+other auxiliary abstractions do not become ECS entities by default.
+
+This is an architectural direction, not an implemented capability. The current
+packages do not yet implement the ECS, Scene Graph, or their public API.
+
+## Agent-Operable Direction
+
+The engine should eventually support structured inspection, modification, and
+verification through shared public contracts. Foundations to consider as
+concrete Runtime and authoring capabilities develop include:
+
+- Stable runtime identity that can be distinguished from persistent identity.
+- Descriptive schemas for components, properties, and resources where dynamic
+  inspection or editing requires them.
+- Structured operations and queries with common validation and actionable
+  diagnostics.
+- Inspection of scenes, entities, components, resources, and relevant runtime
+  state through supported contracts.
+
+Studio, TypeScript consumers, and future external tools should use the same
+contracts rather than establish independent mutation paths. MCP may be added as
+a future adapter, but Runtime contracts must not depend on MCP, an LLM SDK, an
+AI provider, or an agent platform. This direction does not add AI to the
+Runtime and does not change the project's optional policy for AI-assisted
+development.
+
 ## Architecture Terminology
 
 To ensure consistency across documentation and implementation, use these

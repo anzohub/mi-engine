@@ -20,12 +20,16 @@ The architecture is designed to evolve through modular capabilities and
 specialized authoring workflows without coupling the engine core to a specific
 platform, framework, or type of experience.
 
+The product direction is progressive adoption: start with a simple TypeScript
+experience without Studio or direct ECS use, then adopt advanced capabilities
+from the same Runtime as needed.
+
 The repository is structured as a monorepo powered by Vite+ and pnpm.
 
 ## Prerequisites
 
 - **Node**: `26.9.0`
-- **pnpm**: `12.4.2`
+- **pnpm**: `12.28.0`
 - A browser with **WebGPU** support enabled
 
 ## Installation

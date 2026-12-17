@@ -1,7 +1,7 @@
 # Core
 
-This package contains framework-agnostic foundational types and systems shared
-by the rest of the engine.
+This package contains framework-agnostic foundational types and primitives
+shared by the rest of the engine.
 
 ## Responsibilities
 

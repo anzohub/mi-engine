@@ -18,7 +18,7 @@ discussions are welcome.
 The monorepo uses strictly pinned toolchains:
 
 - **Node.js**: `26.9.0`
-- **pnpm**: `12.4.2`
+- **pnpm**: `12.28.0`
 - **Vite+ (`vp`)**: `0.3.2`
 
 Before developing, ensure the correct Node and pnpm versions are active, then
