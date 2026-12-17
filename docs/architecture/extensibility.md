@@ -58,11 +58,26 @@ other auxiliary abstractions do not become ECS entities by default.
 This is an architectural direction, not an implemented capability. The current
 packages do not yet implement the ECS, Scene Graph, or their public API.
 
-## Agent-Operable Direction
+## Agent Operability (Future Cross-Cutting Direction)
 
-The engine should eventually support structured inspection, modification, and
-verification through shared public contracts. Foundations to consider as
-concrete Runtime and authoring capabilities develop include:
+As mi-engine's public APIs evolve, prefer contracts that allow applications
+and external tools, including agents, to discover and inspect capabilities and
+perform validated operations where supported. These consumers should use the
+same Runtime state and public contracts rather than require a parallel
+agent-specific API or state model.
+
+This is a product and architectural direction, not an implemented guarantee.
+It does not require every capability to be agent-addressable, a dedicated
+automation API, AI in the Runtime, or a specific protocol or provider. Any
+additional metadata or structured operations should be introduced when
+concrete capabilities justify them.
+
+Agent operability is separate from the repository's policy for AI-assisted
+development. Any future protocol integration, including MCP, should remain an
+optional adapter over shared public contracts, not a Runtime dependency.
+
+Potential foundations to consider as concrete Runtime and authoring
+capabilities develop include:
 
 - Stable runtime identity that can be distinguished from persistent identity.
 - Descriptive schemas for components, properties, and resources where dynamic
@@ -71,13 +86,6 @@ concrete Runtime and authoring capabilities develop include:
   diagnostics.
 - Inspection of scenes, entities, components, resources, and relevant runtime
   state through supported contracts.
-
-Studio, TypeScript consumers, and future external tools should use the same
-contracts rather than establish independent mutation paths. MCP may be added as
-a future adapter, but Runtime contracts must not depend on MCP, an LLM SDK, an
-AI provider, or an agent platform. This direction does not add AI to the
-Runtime and does not change the project's optional policy for AI-assisted
-development.
 
 ## Architecture Terminology
 
