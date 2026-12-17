@@ -5,6 +5,9 @@
     "github.vscode-github-actions",
     "stylelint.vscode-stylelint",
     "streetsidesoftware.code-spell-checker",
-    "davidanson.vscode-markdownlint"
+    "davidanson.vscode-markdownlint",
+    "vitest.explorer",
+    "ms-playwright.playwright",
+    "oxc.oxc-vscode"
   ]
 }
