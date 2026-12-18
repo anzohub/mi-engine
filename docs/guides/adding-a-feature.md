@@ -331,7 +331,7 @@ Run the repository validation checks after implementation:
 
 ```bash
 pnpm check
-vp run -r test
+vp run -r --no-bail --if-present test
 vp run -r build
 ```
 

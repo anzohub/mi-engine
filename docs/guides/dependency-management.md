@@ -482,7 +482,7 @@ Use the repository task runner to execute each package's declared `test`
 script:
 
 ```bash
-vp run -r test
+vp run -r --no-bail --if-present test
 ```
 
 This preserves the test command defined by each workspace package.
@@ -500,7 +500,7 @@ For example, an Angular application may define:
 In that case:
 
 ```bash
-vp run -r test
+vp run -r --no-bail --if-present test
 ```
 
 will invoke:
@@ -536,7 +536,7 @@ For an Angular application, prefer its `ng test` integration through the
 workspace task graph:
 
 ```bash
-vp run -r test
+vp run -r --no-bail --if-present test
 ```
 
 This ensures that Angular-specific test setup is applied.
@@ -614,7 +614,7 @@ After dependency updates, run the repository validation checks:
 
 ```bash
 pnpm check
-vp run -r test
+vp run -r --no-bail --if-present test
 vp run -r build
 ```
 

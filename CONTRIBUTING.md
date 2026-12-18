@@ -19,7 +19,7 @@ The monorepo uses strictly pinned toolchains:
 
 - **Node.js**: `26.9.0`
 - **pnpm**: `12.28.0`
-- **Vite+ (`vp`)**: `0.3.2`
+- **Vite+ (`vp`)**: `1.11.0`
 
 Before developing, ensure the correct Node and pnpm versions are active, then
 install dependencies:
@@ -41,7 +41,7 @@ Run the required validation commands to verify your changes:
 - **Execute test suites across packages**:
 
   ```bash
-  vp run -r test
+  vp run -r --no-bail --if-present test
   ```
 
 - **Build all workspace packages**:
