@@ -53,7 +53,7 @@ The monorepo uses `vp` (Vite+) to run workspace commands:
 - **Run the tests**:
 
   ```bash
-  vp run -r test
+  vp run -r --no-bail --if-present test
   ```
 
 - **Build the monorepo**:

@@ -10,7 +10,8 @@ and internal development workflows, complementing the root `CONTRIBUTING.md`.
 - **Public API Discipline**: Expose symbols deliberately through top-level
   package index exports.
 - **Verification Commands**: Ensure all validation scripts (`vp check`,
-  `vp run -r test`, `vp run -r build`) pass before requesting review.
+  `vp run -r --no-bail --if-present test`, `vp run -r build`) pass before
+  requesting review.
 - **Architectural Changes**: Any modification that alters package boundaries or
   introduces core dependencies requires an ADR in `adr/`.
 
