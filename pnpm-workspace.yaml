@@ -18,8 +18,8 @@ catalog:
   tslib: "2.9.1"
   typedoc: "0.28.20"
   typescript: "6.0.3"
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
-  vite-plus: 1.11.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
   vitest: 5.1.2
 
 catalogs:
@@ -48,3 +48,14 @@ allowBuilds:
   esbuild: true
   lmdb: true
   msgpackr-extract: true
+minimumReleaseAgeExclude:
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - tsrs
+  - "@tsrs/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"
