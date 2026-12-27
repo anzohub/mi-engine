@@ -28,7 +28,7 @@ catalogs:
     "@angular/compiler": "22.3.3"
     "@angular/core": "22.3.3"
     "@angular/forms": "22.3.3"
-    "@angular/platform-browser": "22.3.3"
+    "@angular/platform-browser": "22.3.4"
     "@angular/router": "22.3.3"
     "@angular/build": "22.3.2"
     "@angular/cli": "22.3.2"
